@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student ID Card</title>
+        <style>
+            body
+            {
+                background-color: lightgreen;
+            }
+            .card
+            {
+                width: 700px;
+                border: 3px solid black;
+                padding: 20px;
+                margin: 50px auto;
+                background-color: beige;
+                border-radius: 15px;
+            }
+            h1{
+                color: darkred;
+                text-align: center;
+            }
+            .photo
+            {
+                width: 150px;
+                height: 180px;
+                border: 2px solid black;
+            }
+            .name
+            {
+                color: darkblue;
+                font-size: 30px;
+                font-weight: bold;
+            }
+            .info
+            {
+                font-size: 22px;
+                margin-top: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <h1>G. Narayanamma Institute of Technology &Science</h1>
+            <img src="img1.jpeg" alt="student photo" class="photo">
+            <p class="name"> MACHA LIKHITHA</p>
+            <p class="info">H.T.No: 25251A05F2</p>
+            <p class="info">Course : B.Tech</p>
+            <p class="info">Branch: CSE</p>
+            <p class="info">Batch : 2025-2029</p>
+            </div>
+    </body>
+</html>
